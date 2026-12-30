@@ -1,0 +1,11 @@
+*.apk
+*.aab
+build/
+app/build/
+.gradle/
+local.properties
+app/src/main/jniLibs/arm64-v8a/libstockfish.so
+app/src/main/jniLibs/armeabi-v7a/libstockfish.so
+.idea/
+*.iml
+.DS_Store
